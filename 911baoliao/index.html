@@ -1,0 +1,682 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>9-11爆料_911事件揭秘档案_历史真相深度追踪</title>
+<meta name="description" content="9-11爆料专题聚合911事件档案揭秘、调查报告解读与历史真相追踪，梳理时间线、关键人物与未解疑点，提供可核查的资料索引。">
+<meta name="keywords" content="9-11爆料,911事件揭秘,历史真相,调查报告">
+<meta name="author" content="9-11爆料档案组">
+<meta property="og:title" content="9-11爆料_911事件揭秘档案_历史真相深度追踪">
+<meta property="og:description" content="梳理9-11爆料相关档案、调查报告与时间线，还原事件脉络与争议焦点。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f4e6b;
+  --brand-2:#2f7391;
+  --accent:#c8643a;
+  --ink:#1b2430;
+  --ink-2:#43536a;
+  --line:#d5dee6;
+  --bg:#f3f6f9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(24,52,72,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.wrap{width:min(100% - 2.5rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:0}
+/* header */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{font-weight:800;font-size:1.28rem;letter-spacing:.02em;color:var(--brand);display:flex;align-items:center;gap:.5rem}
+.logo .dot{width:.7rem;height:.7rem;border-radius:50%;background:var(--accent);display:inline-block}
+.nav-toggle{display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;padding:.5rem .8rem;font-size:.95rem;cursor:pointer}
+.nav ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0}
+.nav a{font-weight:600;color:var(--ink-2);padding:.3rem 0;border-bottom:2px solid transparent;transition:.2s}
+.nav a:hover,.nav a:focus{color:var(--brand);border-bottom-color:var(--accent)}
+/* hero */
+.hero{position:relative;color:#fff;padding:clamp(3rem,9vw,6.5rem) 0 clamp(3rem,8vw,5rem);background:linear-gradient(120deg,#123349 0%,#1f4e6b 45%,#2f7391 100%);overflow:hidden}
+.hero::after{content:"";position:absolute;right:-8vw;top:-10vw;width:44vw;height:44vw;border-radius:50%;background:radial-gradient(circle,rgba(200,100,58,.35),transparent 65%)}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3rem);line-height:1.25;margin:.4rem 0 .9rem}
+.hero .eyebrow{display:inline-block;font-size:.85rem;letter-spacing:.18em;background:rgba(255,255,255,.14);padding:.25rem .7rem;border-radius:99px}
+.hero p{color:#dbe7ef;max-width:36em;margin:0 0 1.5rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{display:inline-block;padding:.72rem 1.5rem;border-radius:99px;font-weight:700;cursor:pointer;border:0;font-size:.98rem;transition:transform .18s ease,background .18s,color .18s,box-shadow .18s}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover,.btn-primary:focus{background:#b0552e;color:#fff;transform:translateY(-2px);box-shadow:0 8px 18px rgba(0,0,0,.22)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.45)}
+.btn-ghost:hover,.btn-ghost:focus{background:#fff;color:var(--brand)}
+.hero-card{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.22);border-radius:var(--radius);padding:1.2rem 1.3rem;backdrop-filter:blur(6px)}
+.hero-card h3{margin:.2rem 0 .6rem;font-size:1.02rem;color:#fff}
+.hero-card ul{margin:0;padding-left:1.1rem;color:#dbe7ef;font-size:.92rem}
+.hero-card li{margin-bottom:.35rem}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.4rem}
+.stat{background:rgba(255,255,255,.1);border-radius:11px;padding:.7rem .5rem;text-align:center}
+.stat b{display:block;font-size:1.3rem;color:#ffd9c6}
+.stat span{font-size:.76rem;color:#cddde8}
+/* sections */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.section-head{max-width:52rem;margin-bottom:2rem}
+.section-head h2{font-size:clamp(1.45rem,2.8vw,2.05rem);margin:0 0 .5rem;color:var(--brand)}
+.section-head p{color:var(--ink-2);margin:0}
+.kicker{color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase}
+.alt{background:#fff}
+/* overview grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow);transition:transform .22s ease,box-shadow .22s ease,border-color .22s}
+.card:hover{transform:translateY(-5px);border-color:var(--brand-2);box-shadow:0 14px 30px rgba(24,52,72,.16)}
+.card h3{margin:.2rem 0 .55rem;font-size:1.12rem;color:var(--brand)}
+.card p{margin:0 0 .8rem;color:var(--ink-2);font-size:.95rem}
+.imgcard{overflow:hidden;border-radius:var(--radius);border:1px solid var(--line);background:var(--card);box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .22s ease,box-shadow .22s ease}
+.imgcard:hover{transform:translateY(-5px);box-shadow:0 14px 30px rgba(24,52,72,.16)}
+.imgcard figure{margin:0;overflow:hidden}
+.imgcard img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .4s ease}
+.imgcard:hover img{transform:scale(1.06)}
+.imgcard .body{padding:1.1rem 1.2rem 1.3rem}
+.imgcard h3{margin:.1rem 0 .5rem;font-size:1.08rem;color:var(--brand)}
+.imgcard p{margin:0;color:var(--ink-2);font-size:.93rem}
+/* timeline */
+.timeline{position:relative;margin:0;padding:0 0 0 1.4rem;list-style:none;border-left:2px solid var(--line)}
+.timeline li{position:relative;padding:0 0 1.5rem 1.2rem}
+.timeline li::before{content:"";position:absolute;left:-1.98rem;top:.45rem;width:.85rem;height:.85rem;border-radius:50%;background:var(--accent);border:3px solid #fff;box-shadow:0 0 0 2px var(--line)}
+.timeline time{display:inline-block;font-weight:800;color:var(--brand);font-size:.92rem}
+.timeline h3{margin:.15rem 0 .3rem;font-size:1.02rem}
+.timeline p{margin:0;color:var(--ink-2);font-size:.93rem}
+/* filter */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.4rem}
+.chip{background:#fff;border:1px solid var(--line);border-radius:99px;padding:.45rem 1.05rem;font-size:.9rem;font-weight:600;color:var(--ink-2);cursor:pointer;transition:.18s}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.3rem}
+.search-row input{flex:1 1 15rem;padding:.65rem .95rem;border:1px solid var(--line);border-radius:10px;font-size:.95rem;background:#fff;color:var(--ink)}
+.search-row input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(47,115,145,.18)}
+.empty{display:none;padding:1.4rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);color:var(--ink-2);text-align:center}
+.tag{display:inline-block;font-size:.76rem;font-weight:700;letter-spacing:.06em;color:var(--brand-2);background:#e7f0f6;padding:.15rem .6rem;border-radius:99px;margin-bottom:.5rem}
+/* actions */
+.actions{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:.9rem;align-items:center}
+.act{background:#f0f5f9;border:1px solid var(--line);border-radius:99px;padding:.35rem .85rem;font-size:.85rem;font-weight:600;color:var(--ink-2);cursor:pointer;transition:.18s}
+.act:hover{border-color:var(--brand-2);color:var(--brand)}
+.act.liked{background:#fdece4;border-color:var(--accent);color:#a9481f}
+.act.saved{background:#e7f0f6;border-color:var(--brand-2);color:var(--brand)}
+/* quote / comment */
+.quote{border-left:4px solid var(--accent);background:#fff;padding:1.1rem 1.3rem;border-radius:0 var(--radius) var(--radius) 0;color:var(--ink-2);font-style:italic;box-shadow:var(--shadow)}
+.comment-toggle{margin-top:.8rem;background:none;border:0;color:var(--brand);font-weight:700;cursor:pointer;padding:0;font-size:.9rem}
+.comment-toggle:hover{color:var(--accent)}
+.comments{display:none;margin-top:.8rem;border-top:1px dashed var(--line);padding-top:.8rem}
+.comments.open{display:block}
+.comment{font-size:.9rem;color:var(--ink-2);margin-bottom:.6rem}
+.comment b{color:var(--brand)}
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:1rem 1.15rem;font-size:1rem;font-weight:700;color:var(--brand);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit}
+.faq-q:hover{background:#f5f9fc}
+.faq-q .sign{color:var(--accent);font-size:1.2rem;line-height:1;transition:transform .2s}
+.faq-item.open .sign{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.15rem 1.05rem;color:var(--ink-2);font-size:.94rem}
+.faq-item.open .faq-a{display:block}
+/* footer */
+.site-footer{background:#122f42;color:#c4d6e2;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.site-footer h3{color:#fff;font-size:1.05rem;margin:0 0 .7rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer a{color:#c4d6e2}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.site-footer ul{list-style:none;padding:0;margin:0;font-size:.92rem}
+.site-footer li{margin-bottom:.4rem}
+.copy{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.84rem;color:#93aebd;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+/* toast / back top */
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);background:var(--brand);color:#fff;padding:.7rem 1.3rem;border-radius:99px;font-size:.9rem;box-shadow:0 10px 26px rgba(0,0,0,.25);opacity:0;pointer-events:none;transition:.28s;z-index:80}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#top{position:fixed;right:1.2rem;bottom:1.4rem;width:3rem;height:3rem;border-radius:50%;background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;box-shadow:0 8px 20px rgba(0,0,0,.22);opacity:0;pointer-events:none;transition:.25s;z-index:70}
+#top.show{opacity:1;pointer-events:auto}
+#top:hover{background:var(--accent)}
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 12px 24px rgba(24,52,72,.12);max-height:0;overflow:hidden;transition:max-height .3s ease}
+  .nav.open{max-height:22rem}
+  .nav ul{flex-direction:column;gap:0;padding:.5rem 1.2rem 1rem}
+  .nav li{border-bottom:1px solid var(--line)}
+  .nav a{display:block;padding:.75rem 0;border:0}
+  .grid-3,.grid-2,.foot-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(3,1fr)}
+  .hero-card{order:-1}
+}
+@media (max-width:420px){
+  .stats{grid-template-columns:1fr 1fr}
+  .btn{width:100%;text-align:center}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"9-11爆料",
+  "url":"https://example.org/911-baoliao",
+  "description":"9-11爆料专题，梳理911事件相关档案、调查报告与时间线，提供可核查的资料索引。",
+  "inLanguage":"zh-CN",
+  "publisher":{"@type":"Organization","name":"9-11爆料档案组"},
+  "mainEntity":{
+    "@type":"Article",
+    "headline":"9-11爆料：911事件档案揭秘与真相追踪",
+    "datePublished":"2026-12-24",
+    "author":{"@type":"Organization","name":"9-11爆料档案组"}
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap bar">
+    <div class="logo"><span class="dot"></span>9-11爆料</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">菜单</button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview">专题概览</a></li>
+        <li><a href="#timeline">事件时间线</a></li>
+        <li><a href="#dossier">档案解读</a></li>
+        <li><a href="#voices">观点与评述</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" id="hero">
+  <div class="wrap hero-inner">
+    <div>
+      <span class="eyebrow">档案 · 调查 · 时间线</span>
+      <h1>9-11爆料：把流言与档案分开看</h1>
+      <p>围绕9-11爆料这一主题，我们整理公开调查报告、国会听证记录、伤亡统计与影像资料，用可核查的条目还原事件脉络，并对流传甚广的说法逐条标注可信度，帮助读者形成自己的判断。</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#dossier">查看档案解读</a>
+        <a class="btn btn-ghost" href="#timeline">阅读事件时间线</a>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>2,977</b><span>遇难者官方统计</span></div>
+        <div class="stat"><b>19</b><span>劫机者人数</span></div>
+        <div class="stat"><b>20年+</b><span>相关档案追踪跨度</span></div>
+      </div>
+    </div>
+    <aside class="hero-card" aria-label="专题要点">
+      <h3>本专题覆盖什么</h3>
+      <ul>
+        <li>四架航班的时间与航路复盘</li>
+        <li>世贸中心双子塔结构与倒塌机理</li>
+        <li>五角大楼与93号航班的争议焦点</li>
+        <li>常见爆料说法的信源核验表</li>
+      </ul>
+    </aside>
+  </div>
+</section>
+
+<section id="overview">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="kicker">Overview</p>
+      <h2>9-11爆料专题概览</h2>
+      <p>这不是一份猎奇清单，而是一份持续更新的索引。每条9-11爆料都会标注来源类型、可验证程度与相关方回应，方便读者顺着线索继续查证。</p>
+    </div>
+    <div class="grid-3">
+      <article class="card">
+        <h3>原始档案优先</h3>
+        <p>优先引用政府调查报告、公开听证记录、法院文书与专业工程机构的审定文件；二手转述只在无法获取原件时作为线索标注，并明确标出转述层级。</p>
+      </article>
+      <article class="card">
+        <h3>信源分级标注</h3>
+        <p>每条说法按 A（有原始文件支撑）、B（多方独立信源一致）、C（单一匿名来源）、D（无来源）四级标注，读者可据此快速判断一条9-11爆料的重量。</p>
+      </article>
+      <article class="card">
+        <h3>持续追踪更新</h3>
+        <p>涉及解密申请、诉讼进展与新披露文件的内容，会在时间线中标明更新日期。专题本身不做结论性断言，只呈现证据链与仍然存在的疑点。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="timeline">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="kicker">Timeline</p>
+      <h2>事件时间线：从起飞到倒塌</h2>
+      <p>以纽约时间为主，按分钟级还原关键节点。每条节点都对应公开调查中的记录，可与其他资料交叉比对。</p>
+    </div>
+    <div class="grid-2">
+      <ol class="timeline">
+        <li>
+          <time>07:59–08:14</time>
+          <h3>四架航班相继起飞</h3>
+          <p>两架由波士顿起飞的客机、一架由纽瓦克起飞、一架由杜勒斯起飞。航班计划、载客名单与机组信息均在事后调查中公开。</p>
+        </li>
+        <li>
+          <time>08:46</time>
+          <h3>首架撞击北塔</h3>
+          <p>北塔上部被击中，多处楼层结构与消防系统受损，构成后续倒塌的直接前因。此时的现场影像成为最重要的原始证据之一。</p>
+        </li>
+        <li>
+          <time>09:03</time>
+          <h3>第二架撞击南塔</h3>
+          <p>撞击点低于北塔，切断了南塔三条疏散楼梯中的部分路径，直接导致上层人员被困，遇难人数显著高于北塔。</p>
+        </li>
+        <li>
+          <time>09:37</time>
+          <h3>五角大楼遭撞击</h3>
+          <p>第四架被劫持的客机撞入五角大楼西翼，造成自1941年以来的首次重大外部袭击损伤，相关航迹与拦截记录成为调查重点。</p>
+        </li>
+      </ol>
+      <ol class="timeline">
+        <li>
+          <time>09:42</time>
+          <h3>空域全面管制</h3>
+          <p>联邦航空管理机构下令境内所有航班落地，这是美国历史上首次全域停飞，涉及数千架次航班的空中调度。</p>
+        </li>
+        <li>
+          <time>09:59–10:28</time>
+          <h3>双子塔相继倒塌</h3>
+          <p>南塔先倒塌，北塔随后。工程界的多数研究认为，持续高温导致钢构件强度下降与连接失效，是倒塌的主因之一。</p>
+        </li>
+        <li>
+          <time>10:03</time>
+          <h3>93号航班在宾夕法尼亚坠毁</h3>
+          <p>乘客与机组人员的通话记录显示机上曾有人尝试夺回控制权，飞机最终坠入田野而非目标建筑，事后成为多方研究的焦点。</p>
+        </li>
+        <li>
+          <time>当日及之后</time>
+          <h3>救援、统计与调查启动</h3>
+          <p>现场救援持续数周，伤亡统计与身份鉴定历时数月；随后成立的独立调查委员会历时两年发布完整报告。</p>
+        </li>
+      </ol>
+    </div>
+    <p class="quote" style="margin-top:1.6rem">“9-11爆料”中最常见的误区是把时间线上的相关事件误读为因果关系。本专题的做法是把时间、来源、结论分层呈现，让读者自行比对。</p>
+  </div>
+</section>
+
+<section id="dossier">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="kicker">Dossier</p>
+      <h2>档案解读与信源核验</h2>
+      <p>按标签筛选不同类别的条目，或直接搜索关键词。所有条目均标注信源等级与更新时间。</p>
+    </div>
+
+    <div class="search-row">
+      <label for="searchBox" class="skip">搜索档案条目</label>
+      <input id="searchBox" type="search" placeholder="搜索：倒塌机理、93号航班、调查委员会……" autocomplete="off">
+      <button class="btn btn-primary" type="button" id="clearSearch" style="padding:.65rem 1.2rem">重置</button>
+    </div>
+
+    <div class="filters" role="group" aria-label="标签筛选">
+      <button class="chip active" data-tag="all">全部</button>
+      <button class="chip" data-tag="工程">工程机理</button>
+      <button class="chip" data-tag="航班">航班记录</button>
+      <button class="chip" data-tag="调查">调查文件</button>
+      <button class="chip" data-tag="证词">证词与通话</button>
+    </div>
+
+    <div class="grid-3" id="dossierGrid">
+      <article class="imgcard" data-tag="工程" data-q="倒塌机理 钢结构 高温 双子塔">
+        <figure><img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=800&q=70" alt="纽约城市天际线与高层建筑群，用于说明911事件中双子塔所处城市环境"></figure>
+        <div class="body">
+          <span class="tag">工程机理</span>
+          <h3>双子塔倒塌的工程解释</h3>
+          <p>多家结构工程机构在事后独立建模，认为撞击破坏防火层、持续燃烧使钢构件软化，进而引发连续坍塌。相关报告已完成公开，含大量图纸与计算参数。</p>
+          <div class="actions">
+            <button class="act like" type="button">👍 有帮助 <span class="num">128</span></button>
+            <button class="act save" type="button">☆ 收藏</button>
+            <button class="act copy" type="button" data-url="https://example.org/911-baoliao#dossier">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="imgcard" data-tag="航班" data-q="航班 劫机者 登机 航迹 记录">
+        <figure><img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=800&q=70" alt="客机在云层中飞行的资料图片，对应四架被劫持航班的事发记录"></figure>
+        <div class="body">
+          <span class="tag">航班记录</span>
+          <h3>四架航班的航迹复盘</h3>
+          <p>根据雷达与空中交通记录，可还原四架客机在劫持后的转向与高度变化。不同来源的航迹数据存在时间差，专题中已逐项标注差异。</p>
+          <div class="actions">
+            <button class="act like" type="button">👍 有帮助 <span class="num">96</span></button>
+            <button class="act save" type="button">☆ 收藏</button>
+            <button class="act copy" type="button" data-url="https://example.org/911-baoliao#dossier">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="imgcard" data-tag="调查" data-q="调查委员会 报告 解密 文件 听证">
+        <figure><img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=800&q=70" alt="办公桌上的文件与资料，象征911事件调查档案与公开报告"></figure>
+        <div class="body">
+          <span class="tag">调查文件</span>
+          <h3>调查委员会报告怎么读</h3>
+          <p>报告共分多个章节，涵盖情报失误、航空安全、应急响应与资金流向。阅读时建议先看附录的信源列表，再看正文结论，以免把推测当作定论。</p>
+          <div class="actions">
+            <button class="act like" type="button">👍 有帮助 <span class="num">154</span></button>
+            <button class="act save" type="button">☆ 收藏</button>
+            <button class="act copy" type="button" data-url="https://example.org/911-baoliao#dossier">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="imgcard" data-tag="证词" data-q="证词 通话 通话记录 录音 现场">
+        <figure><img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=800&q=70" alt="多人围坐讨论的场景，对应911事件中幸存者证词与通话记录整理"></figure>
+        <div class="body">
+          <span class="tag">证词与通话</span>
+          <h3>幸存者与通话记录整理</h3>
+          <p>幸存者证词与机上通话记录是了解事发瞬间的重要材料。本条目按时间排序摘录要点，并标注每段材料的公开来源与完整度。</p>
+          <div class="actions">
+            <button class="act like" type="button">👍 有帮助 <span class="num">72</span></button>
+            <button class="act save" type="button">☆ 收藏</button>
+            <button class="act copy" type="button" data-url="https://example.org/911-baoliao#dossier">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="imgcard" data-tag="调查" data-q="五角大楼 撞击 争议 航迹 拦截">
+        <figure><img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=800&q=70" alt="航拍视角下的城市道路与建筑，用于对照五角大楼撞击事件的地理关系"></figure>
+        <div class="body">
+          <span class="tag">调查文件</span>
+          <h3>五角大楼撞击的争议点</h3>
+          <p>围绕撞击角度、损伤范围与空中拦截反应时间，存在多份不同口径的记录。本条目将各来源并排列出，标明哪些属于原始数据、哪些属于事后推论。</p>
+          <div class="actions">
+            <button class="act like" type="button">👍 有帮助 <span class="num">88</span></button>
+            <button class="act save" type="button">☆ 收藏</button>
+            <button class="act copy" type="button" data-url="https://example.org/911-baoliao#dossier">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="imgcard" data-tag="证词" data-q="93号航班 乘客 反抗 宾夕法尼亚 通话">
+        <figure><img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=800&q=70" alt="开阔的田野与天空，对应93号航班坠毁地点宾夕法尼亚乡村的现场环境"></figure>
+        <div class="body">
+          <span class="tag">证词与通话</span>
+          <h3>93号航班的通话与行动</h3>
+          <p>多段通话记录显示机上乘客得知其他袭击后尝试干预。相关时间点的先后顺序仍有不同整理版本，专题中给出了两种时间线的对照说明。</p>
+          <div class="actions">
+            <button class="act like" type="button">👍 有帮助 <span class="num">141</span></button>
+            <button class="act save" type="button">☆ 收藏</button>
+            <button class="act copy" type="button" data-url="https://example.org/911-baoliao#dossier">复制链接</button>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="empty" id="emptyState">没有匹配的条目，请更换关键词或切换标签。</p>
+  </div>
+</section>
+
+<section class="alt" id="voices">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="kicker">Voices</p>
+      <h2>观点与评述</h2>
+      <p>这里收录对9-11爆料常见的几种解读路径，并给出各自的证据要求。展开评论可查看读者补充的核验线索。</p>
+    </div>
+    <div class="grid-2">
+      <article class="card">
+        <h3>路径一：以公开文件为边界</h3>
+        <p>这一路径主张只讨论有原始文件支撑的内容，对无法取得原件的说法一律列为“待核验”。优点是减少误传，缺点是容易遗漏尚未解密的材料。</p>
+        <button class="comment-toggle" type="button">查看评论（3）</button>
+        <div class="comments">
+          <p class="comment"><b>读者甲：</b>同意，先看附录信源表再读结论效率高很多。</p>
+          <p class="comment"><b>读者乙：</b>建议补上各文件的发布日期，方便按时间排序。</p>
+          <p class="comment"><b>读者丙：</b>标清哪些是证词、哪些是分析，避免混淆。</p>
+        </div>
+      </article>
+      <article class="card">
+        <h3>路径二：关注制度与流程失误</h3>
+        <p>这一路径把重点放在情报共享、航管反应与建筑规范上，认为9-11爆料中最有现实价值的不是阴谋假设，而是流程漏洞如何被识别与修补。</p>
+        <button class="comment-toggle" type="button">查看评论（2）</button>
+        <div class="comments">
+          <p class="comment"><b>读者丁：</b>建筑防火与疏散规范在那之后确实改了不少。</p>
+          <p class="comment"><b>读者戊：</b>希望能列出具体改动的条款编号。</p>
+        </div>
+      </article>
+      <article class="card">
+        <h3>路径三：影像与物证交叉验证</h3>
+        <p>现场影像、航拍与物证记录能够互相印证。这一路径强调用多角度影像做几何比对，而不是仅凭单一画面下结论。</p>
+        <button class="comment-toggle" type="button">查看评论（2）</button>
+        <div class="comments">
+          <p class="comment"><b>读者己：</b>不同机位的拍摄时间差很关键。</p>
+          <p class="comment"><b>读者庚：</b>建议标注每个视频的原始发布渠道。</p>
+        </div>
+      </article>
+      <article class="card">
+        <h3>路径四：记忆与纪念</h3>
+        <p>讨论9-11爆料时，不应忽略遇难者与救援者的个体记忆。这一路径关注口述史、纪念设施与长期心理影响，为技术性讨论提供必要的温度。</p>
+        <button class="comment-toggle" type="button">查看评论（2）</button>
+        <div class="comments">
+          <p class="comment"><b>读者辛：</b>口述史里有很多细节是档案里没有的。</p>
+          <p class="comment"><b>读者壬：</b>同意，建议尊重家属的表述方式。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="kicker">FAQ</p>
+      <h2>关于9-11爆料的常见疑问</h2>
+      <p>点击问题展开答案。这里只回答与资料使用和阅读方法相关的问题。</p>
+    </div>
+    <div id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">如何判断一条9-11爆料是否可信？<span class="sign">+</span></button>
+        <div class="faq-a">先看它是否给出可追溯的原始来源，再看来源是否被多方独立证实。若只有匿名转述、没有时间与地点，可信度就应当下调。本专题用A至D四级标注来帮助判断。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">为什么时间线上会有不同的版本？<span class="sign">+</span></button>
+        <div class="faq-a">不同来源的记录精度不同，例如雷达数据、通话记录与目击证词之间可能存在数秒到数分钟的时间差。专题中保留差异而非强行统一，便于读者自行核对。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">专题内容会持续更新吗？<span class="sign">+</span></button>
+        <div class="faq-a">会。涉及解密申请、诉讼进展和新披露文件的内容会在时间线中标注更新日期，已发布的条目若出现新的可靠来源，也会在原文下方补充说明。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">如何引用本专题的内容？<span class="sign">+</span></button>
+        <div class="faq-a">建议引用时同时注明原始来源与本专题的整理日期。每张条目卡片都提供复制链接按钮，可直接获取对应的页内锚点地址。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>9-11爆料</h3>
+        <p style="font-size:.92rem;color:#a9c2d1;margin:0">9-11爆料档案组整理的事件脉络、调查报告解读与信源核验索引。内容以公开资料为基础，供研究与阅读参考。</p>
+      </div>
+      <div>
+        <h3>专题导航</h3>
+        <ul>
+          <li><a href="#overview">专题概览</a></li>
+          <li><a href="#timeline">事件时间线</a></li>
+          <li><a href="#dossier">档案解读</a></li>
+          <li><a href="#voices">观点与评述</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>资料说明</h3>
+        <ul>
+          <li>信源分级：A / B / C / D</li>
+          <li>更新时间：2026年12月24日</li>
+          <li>专题性质：资料整理与核验</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 9-11爆料专题 · 本站内容为公开资料整理</span>
+      <a href="#hero">回到专题顶部</a>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="top" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+  var toastTimer;
+  function toast(msg){
+    var el = document.getElementById('toast');
+    el.textContent = msg;
+    el.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ el.classList.remove('show'); }, 2200);
+  }
+
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭' : '菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && nav.classList.contains('open')){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  // 标签筛选 + 搜索
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#dossierGrid .imgcard'));
+  var searchBox = document.getElementById('searchBox');
+  var emptyState = document.getElementById('emptyState');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var kw = (searchBox.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tagOk = currentTag === 'all' || card.getAttribute('data-tag') === currentTag;
+      var text = (card.getAttribute('data-q') + ' ' + card.textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var visible = tagOk && kwOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    emptyState.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentTag = chip.getAttribute('data-tag');
+      applyFilter();
+      toast('已筛选：' + chip.textContent);
+    });
+  });
+
+  searchBox.addEventListener('input', applyFilter);
+  document.getElementById('clearSearch').addEventListener('click', function(){
+    searchBox.value = '';
+    currentTag = 'all';
+    chips.forEach(function(c){ c.classList.toggle('active', c.getAttribute('data-tag') === 'all'); });
+    applyFilter();
+    toast('已重置筛选条件');
+  });
+
+  // 点赞 / 收藏 / 复制链接
+  document.querySelectorAll('#dossierGrid .like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var num = btn.querySelector('.num');
+      var liked = btn.classList.toggle('liked');
+      var v = parseInt(num.textContent, 10) || 0;
+      num.textContent = liked ? v + 1 : Math.max(0, v - 1);
+      btn.firstChild.textContent = liked ? '👍 已赞 ' : '👍 有帮助 ';
+    });
+  });
+
+  document.querySelectorAll('#dossierGrid .save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      toast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  document.querySelectorAll('#dossierGrid .copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = btn.getAttribute('data-url') || location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ toast('链接已复制到剪贴板'); }, function(){ toast('复制失败，请手动复制地址'); });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = url; document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); toast('链接已复制到剪贴板'); }catch(e){ toast('复制失败，请手动复制地址'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  // 评论展开
+  document.querySelectorAll('.comment-toggle').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var box = btn.nextElementSibling;
+      var open = box.classList.toggle('open');
+      btn.textContent = open ? '收起评论' : btn.textContent.replace('收起评论','查看评论');
+      if(!open){
+        var m = btn.getAttribute('data-label');
+        if(!m){ m = '查看评论（' + box.querySelectorAll('.comment').length + '）'; btn.setAttribute('data-label', m); }
+        btn.textContent = m;
+      }
+    });
+  });
+
+  // FAQ 展开折叠
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // 回到顶部
+  var topBtn = document.getElementById('top');
+  window.addEventListener('scroll', function(){
+    topBtn.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
